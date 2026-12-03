@@ -1,6 +1,4 @@
-"# .github"
-
-# [GnomonLabs]
+# GnomonLabs
 
 **Software engineering lab building high-performance systems infrastructure, polyglot SDKs, and enterprise-grade AI solutions.**
 
