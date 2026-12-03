@@ -36,7 +36,7 @@ Because we build diverse tools across multiple ecosystems, **each repository is 
 
 Looking for a **Commercial License** for our drivers, or need our engineering team to build a custom high-performance system?
 
-* **Website:** [https://gnomonlabs.com](https://gnomonlabs.com)
-* **Commercial & Enterprise Inquiries:** [contact@gnomonlabs.com](mailto:contact@gnomonlabs.com)
-* **Security & Vulnerability Reports:** [security@gnomonlabs.com](mailto:security@gnomonlabs.com)
+* **Website:** [https://gnomonlabs.xyz](https://gnomonlabs.xyz)
+* **Commercial & Enterprise Inquiries:** [contact@gnomonlabs.xyz](mailto:contact@gnomonlabs.xyz)
+* **Security & Vulnerability Reports:** [security@gnomonlabs.xyz](mailto:security@gnomonlabs.xyz)
  
