@@ -32,7 +32,7 @@ You **need a Commercial License** if:
 To request pricing, enterprise terms, or OEM licensing agreements, please contact our commercial team:
 
 * **Commercial Inquiries:** [contact@gnomonlabs.xyz](mailto:contact@gnomonlabs.xyz) *(reemplaza con tu correo real)*
-* **Organization:** Gnomon Labs ([https://github.xyz](https://github.xyz))
+* **Organization:** Gnomon Labs ([https://github.com/gnomonlabs](https://github.com/gnomonlabs))
 
 ---
 
